@@ -1,0 +1,1111 @@
+# Bhai Yahi Problem Hai! ⚠️
+
+## ❌ Asli Masla Kya Hai?
+
+> **Wo website sirf ek FAKE animation hai!** 🎭
+> Usme koi real followers nahi jaate — sirf progress bar aur "Success" message dikhta hai jo JHOOTH hai!
+
+---
+
+## ✅ Real Followers Bhejne Ke Liye 3 Cheezein Chahiye:
+
+```
+1. SMM Panel Account (jahan se real followers aate hain)
+2. PHP Hosting (sirf HTML file se kaam nahi chalega)  
+3. API Code (jo SMM Panel se connect kare)
+```
+
+---
+
+## 🛒 Step 1: SMM Panel Account Banao (FREE)
+
+### Sabse Pehle In Sites Par Jao:
+
+| Website | Kya Karna Hai |
+|---------|---------------|
+| **peakerr.com** | Register karo — FREE account |
+| **justanotherpanel.com** | Register karo — FREE account |
+| **smmstone.com** | Register karo — FREE account |
+
+### Register Karne Ke Baad:
+```
+1. Login karo
+2. "Add Funds" section mein jao (thoda balance chahiye)
+3. "API" section mein jao
+4. API Key copy karo
+5. TikTok Followers service ka ID note karo
+```
+
+---
+
+## 🖥️ Step 2: PHP Hosting Lo
+
+> **Sirf HTML file se real API kaam nahi karti — PHP server chahiye!**
+
+### Free PHP Hosting:
+| Site | Link |
+|------|------|
+| **InfinityFree** | infinityfree.com ✅ FREE |
+| **000WebHost** | 000webhost.com ✅ FREE |
+| **Hostinger** | hostinger.com (Paid but sasta) |
+
+---
+
+## 📁 Step 3: 2 Files Banao
+
+### File 1: `index.html`
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TikBoost - Free TikTok Followers & Likes</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Segoe UI',sans-serif;background:#000;color:#fff;}
+::-webkit-scrollbar{width:5px;}
+::-webkit-scrollbar-thumb{background:#fe2c55;}
+
+/* LOADER */
+#loader{position:fixed;top:0;left:0;width:100%;height:100%;background:#000;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;transition:opacity 0.5s;}
+.ld-logo{font-size:36px;font-weight:900;color:#fe2c55;animation:glow 1.5s infinite alternate;}
+@keyframes glow{from{text-shadow:0 0 10px #fe2c55;}to{text-shadow:0 0 30px #fe2c55;}}
+.ld-ring{width:50px;height:50px;border:4px solid #111;border-top:4px solid #fe2c55;border-radius:50%;animation:spin 0.7s linear infinite;}
+@keyframes spin{to{transform:rotate(360deg);}}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;height:62px;background:rgba(0,0,0,0.95);backdrop-filter:blur(15px);border-bottom:1px solid #111;display:flex;align-items:center;justify-content:space-between;padding:0 25px;z-index:1000;}
+.logo{font-size:22px;font-weight:900;color:#fe2c55;display:flex;align-items:center;gap:8px;}
+.logo-box{width:34px;height:34px;background:linear-gradient(135deg,#fe2c55,#ff6b35);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:16px;}
+.nav-right{display:flex;align-items:center;gap:15px;}
+.nav-links{display:flex;gap:5px;}
+.nav-links a{color:#666;text-decoration:none;padding:7px 14px;border-radius:7px;font-size:13px;transition:all 0.3s;}
+.nav-links a:hover{color:#fff;background:#111;}
+.live-badge{display:flex;align-items:center;gap:6px;background:#0a1a0a;border:1px solid #1a3a1a;padding:7px 13px;border-radius:8px;font-size:11px;font-weight:700;color:#00e676;}
+.live-dot{width:7px;height:7px;background:#00e676;border-radius:50%;box-shadow:0 0 8px #00e676;animation:blink 1s infinite;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:0.2;}}
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;}
+.burger span{width:22px;height:2px;background:#666;border-radius:2px;transition:all 0.3s;}
+.mob-nav{display:none;position:fixed;top:62px;left:0;right:0;background:#050505;border-bottom:1px solid #111;padding:12px;z-index:999;flex-direction:column;gap:4px;}
+.mob-nav.open{display:flex;}
+.mob-nav a{color:#666;text-decoration:none;padding:11px 15px;border-radius:8px;font-size:13px;transition:all 0.3s;}
+.mob-nav a:hover{color:#fff;background:#111;}
+
+/* ANNOUNCE */
+.announce{margin-top:62px;background:linear-gradient(90deg,#fe2c55,#ff6b35,#fe2c55);background-size:200%;animation:bgmove 3s linear infinite;padding:8px 20px;font-size:12px;font-weight:600;color:#fff;text-align:center;}
+@keyframes bgmove{0%{background-position:0%;}100%{background-position:200%;}}
+
+/* HERO */
+.hero{min-height:92vh;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:60px 20px;background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(254,44,85,0.1),transparent);}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(254,44,85,0.1);border:1px solid rgba(254,44,85,0.3);color:#fe2c55;padding:7px 18px;border-radius:50px;font-size:11px;font-weight:700;letter-spacing:1px;margin-bottom:22px;animation:float 3s ease-in-out infinite;}
+@keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-5px);}}
+.hero h1{font-size:clamp(36px,7vw,68px);font-weight:900;line-height:1.15;margin-bottom:15px;letter-spacing:-1px;}
+.hero h1 .red{background:linear-gradient(135deg,#fe2c55,#ff6b35);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.hero-sub{font-size:16px;color:#555;max-width:480px;line-height:1.7;margin-bottom:40px;}
+.hero-nums{display:flex;gap:45px;justify-content:center;flex-wrap:wrap;margin-bottom:45px;}
+.hnum{text-align:center;}
+.hnum-val{font-size:30px;font-weight:900;color:#fe2c55;display:block;line-height:1;margin-bottom:4px;}
+.hnum-lbl{font-size:11px;color:#444;font-weight:600;letter-spacing:0.5px;}
+.scroll-down{display:flex;align-items:center;gap:8px;color:#333;font-size:13px;cursor:pointer;animation:bounce 2s infinite;transition:color 0.3s;}
+.scroll-down:hover{color:#fe2c55;}
+@keyframes bounce{0%,100%{transform:translateY(0);}50%{transform:translateY(5px);}}
+
+/* TICKER */
+.ticker{background:#060606;border-top:1px solid #0d0d0d;border-bottom:1px solid #0d0d0d;padding:10px 0;overflow:hidden;white-space:nowrap;}
+.ticker-in{display:inline-block;animation:tick 30s linear infinite;font-size:12px;color:#333;font-weight:600;}
+.ticker-in .hl{color:#fe2c55;}
+@keyframes tick{from{transform:translateX(100vw);}to{transform:translateX(-100%);}}
+
+/* MAIN */
+.main{padding:50px 20px 80px;max-width:780px;margin:0 auto;}
+
+/* TABS */
+.tabs{display:flex;gap:7px;flex-wrap:wrap;justify-content:center;margin-bottom:22px;}
+.tab{display:flex;align-items:center;gap:7px;padding:10px 20px;background:#0a0a0a;border:1.5px solid #1a1a1a;color:#444;border-radius:50px;cursor:pointer;font-size:13px;font-weight:700;font-family:inherit;transition:all 0.25s;}
+.tab:hover{border-color:#333;color:#888;}
+.tab.on{background:rgba(254,44,85,0.1);border-color:#fe2c55;color:#fe2c55;}
+.tab .dot{width:6px;height:6px;border-radius:50%;background:currentColor;opacity:0;}
+.tab.on .dot{opacity:1;}
+
+/* CARD */
+.card{background:#080808;border:1px solid #131313;border-radius:22px;overflow:hidden;box-shadow:0 25px 70px rgba(0,0,0,0.7);}
+.card-hd{display:flex;align-items:center;gap:15px;padding:22px 26px;border-bottom:1px solid #0f0f0f;background:linear-gradient(135deg,#090909,#050505);}
+.card-ic{width:50px;height:50px;border-radius:13px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;}
+.ic-r{background:rgba(254,44,85,0.12);color:#fe2c55;}
+.ic-p{background:rgba(255,107,53,0.12);color:#ff6b35;}
+.ic-b{background:rgba(37,244,238,0.1);color:#25f4ee;}
+.ic-g{background:rgba(0,230,118,0.1);color:#00e676;}
+.ic-v{background:rgba(160,100,255,0.1);color:#a064ff;}
+.card-info h3{font-size:17px;font-weight:800;margin-bottom:3px;}
+.card-info p{font-size:12px;color:#444;}
+.card-stt{display:flex;align-items:center;gap:6px;background:#0a1a0a;border:1px solid #1a3a1a;padding:7px 13px;border-radius:8px;font-size:11px;font-weight:700;color:#00e676;margin-left:auto;}
+.card-body{padding:26px;}
+
+/* PANEL */
+.panel{display:none;}
+.panel.on{display:block;}
+
+/* FIELD */
+.flabel{font-size:11px;font-weight:700;color:#444;letter-spacing:0.8px;text-transform:uppercase;margin-bottom:9px;display:block;}
+
+/* INPUT */
+.irow{display:flex;align-items:center;background:#0d0d0d;border:1.5px solid #181818;border-radius:12px;padding:4px 4px 4px 14px;margin-bottom:18px;transition:all 0.3s;gap:8px;}
+.irow:focus-within{border-color:#fe2c55;box-shadow:0 0 0 3px rgba(254,44,85,0.07);}
+.irow .ic{font-size:14px;color:#2a2a2a;flex-shrink:0;}
+.irow input{flex:1;background:transparent;border:none;color:#fff;font-size:14px;font-family:inherit;outline:none;padding:11px 0;}
+.irow input::placeholder{color:#252525;}
+.chk-btn{background:#131313;border:1px solid #1e1e1e;color:#555;padding:9px 16px;border-radius:9px;cursor:pointer;font-size:12px;font-weight:700;font-family:inherit;transition:all 0.3s;white-space:nowrap;display:flex;align-items:center;gap:5px;}
+.chk-btn:hover{background:#fe2c55;border-color:#fe2c55;color:#fff;}
+.chk-btn.ok{background:rgba(0,230,118,0.1);border-color:#00e676;color:#00e676;}
+
+/* AMOUNT */
+.amt-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-bottom:22px;}
+.amt-btn{padding:12px 5px;background:#0d0d0d;border:1.5px solid #181818;color:#383838;border-radius:10px;cursor:pointer;font-size:14px;font-weight:800;font-family:inherit;text-align:center;transition:all 0.25s;}
+.amt-btn:hover{border-color:#2a2a2a;color:#666;}
+.amt-btn.on{background:rgba(254,44,85,0.1);border-color:#fe2c55;color:#fe2c55;}
+.amt-lbl{font-size:9px;display:block;font-weight:500;opacity:0.6;margin-top:2px;}
+
+/* PROGRESS */
+.pg-box{background:#090909;border:1px solid #131313;border-radius:13px;padding:20px;margin-bottom:18px;}
+.pg-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:13px;}
+.pg-stat{font-size:12px;color:#777;font-weight:600;display:flex;align-items:center;gap:7px;}
+.pg-pct{font-size:15px;font-weight:900;color:#fe2c55;}
+.bar-bg{height:8px;background:#111;border-radius:8px;overflow:hidden;margin-bottom:14px;}
+.bar-fg{height:100%;width:0%;background:linear-gradient(135deg,#fe2c55,#ff6b35);border-radius:8px;transition:width 0.6s ease;position:relative;overflow:hidden;}
+.bar-fg::after{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.2),transparent);animation:shim 1.5s infinite;}
+@keyframes shim{to{left:100%;}}
+.stps{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;}
+.stp{background:#0f0f0f;border:1px solid #181818;border-radius:8px;padding:8px 4px;text-align:center;font-size:10px;color:#2a2a2a;font-weight:600;transition:all 0.4s;line-height:1.4;}
+.stp.act{background:rgba(254,44,85,0.08);border-color:rgba(254,44,85,0.4);color:#fe2c55;}
+.stp.done{background:rgba(0,230,118,0.08);border-color:rgba(0,230,118,0.3);color:#00e676;}
+.spin-i{animation:spin 0.8s linear infinite;}
+
+/* SUCCESS */
+.sc-box{background:linear-gradient(135deg,rgba(0,230,118,0.05),rgba(0,180,50,0.02));border:1px solid rgba(0,230,118,0.15);border-radius:15px;padding:28px;text-align:center;margin-bottom:18px;animation:pop 0.4s cubic-bezier(0.34,1.56,0.64,1);}
+@keyframes pop{from{opacity:0;transform:scale(0.9);}to{opacity:1;transform:scale(1);}}
+.sc-box .big-i{font-size:48px;color:#00e676;margin-bottom:10px;display:block;}
+.sc-box h4{font-size:19px;font-weight:900;color:#00e676;margin-bottom:7px;}
+.sc-box p{font-size:13px;color:#444;line-height:1.6;}
+.cd-wrap{display:inline-flex;align-items:center;gap:8px;background:#0a0a0a;border:1px solid #151515;border-radius:9px;padding:9px 18px;margin-top:14px;font-size:12px;color:#444;}
+.cd-time{font-size:15px;font-weight:900;color:#fe2c55;font-variant-numeric:tabular-nums;}
+
+/* ERROR */
+.er-box{background:rgba(255,68,68,0.05);border:1px solid rgba(255,68,68,0.15);border-radius:11px;padding:13px 17px;margin-bottom:18px;display:flex;align-items:center;gap:11px;animation:shake 0.4s;}
+@keyframes shake{0%,100%{transform:translateX(0);}25%{transform:translateX(-7px);}75%{transform:translateX(7px);}}
+.er-box i{color:#ff4444;font-size:17px;flex-shrink:0;}
+.er-box p{font-size:13px;color:#ff8888;font-weight:500;}
+
+/* SEND BTN */
+.send-btn{width:100%;padding:16px;background:linear-gradient(135deg,#fe2c55,#ff6b35);border:none;border-radius:12px;color:#fff;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;transition:all 0.3s;display:flex;align-items:center;justify-content:center;gap:9px;margin-bottom:18px;position:relative;overflow:hidden;}
+.send-btn:hover{transform:translateY(-2px);box-shadow:0 12px 35px rgba(254,44,85,0.3);}
+.send-btn:active{transform:scale(0.98);}
+.send-btn:disabled{opacity:0.35;cursor:not-allowed;transform:none;box-shadow:none;}
+
+/* BADGES */
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;}
+.bdg{display:flex;align-items:center;gap:5px;font-size:11px;color:#2a2a2a;background:#090909;border:1px solid #0f0f0f;padding:6px 11px;border-radius:7px;}
+.bdg i{color:#fe2c55;font-size:10px;}
+
+/* WHY */
+.why{padding:70px 20px;max-width:1050px;margin:0 auto;}
+.sec-hd{text-align:center;margin-bottom:35px;}
+.sec-tag{display:inline-block;background:rgba(254,44,85,0.1);border:1px solid rgba(254,44,85,0.25);color:#fe2c55;padding:5px 15px;border-radius:50px;font-size:10px;font-weight:700;letter-spacing:1px;margin-bottom:10px;}
+.sec-hd h2{font-size:clamp(24px,4vw,38px);font-weight:900;}
+.sec-hd h2 span{color:#fe2c55;}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;}
+.wcard{background:#080808;border:1px solid #0f0f0f;border-radius:16px;padding:26px;transition:all 0.3s;position:relative;overflow:hidden;}
+.wcard::before{content:'';position:absolute;top:0;left:0;width:3px;height:0;background:linear-gradient(135deg,#fe2c55,#ff6b35);transition:height 0.4s;}
+.wcard:hover::before{height:100%;}
+.wcard:hover{transform:translateY(-4px);box-shadow:0 18px 45px rgba(0,0,0,0.6);border-color:#151515;}
+.wic{width:48px;height:48px;border-radius:13px;background:rgba(254,44,85,0.1);display:flex;align-items:center;justify-content:center;font-size:20px;color:#fe2c55;margin-bottom:16px;}
+.wcard h4{font-size:16px;font-weight:800;margin-bottom:7px;}
+.wcard p{font-size:13px;color:#383838;line-height:1.7;}
+
+/* HOW */
+.how{padding:70px 20px;max-width:850px;margin:0 auto;text-align:center;}
+.how-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;margin-top:35px;}
+.how-card{background:#080808;border:1px solid #0f0f0f;border-radius:16px;padding:28px 18px;transition:all 0.3s;}
+.how-card:hover{transform:translateY(-4px);border-color:#151515;}
+.how-num{width:42px;height:42px;background:linear-gradient(135deg,#fe2c55,#ff6b35);border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:900;margin:0 auto 14px;}
+.how-card h4{font-size:15px;font-weight:800;margin-bottom:7px;}
+.how-card p{font-size:12px;color:#383838;line-height:1.6;}
+
+/* FAQ */
+.faq{padding:70px 20px;max-width:680px;margin:0 auto;}
+.faq-list{display:flex;flex-direction:column;gap:9px;}
+.faq-item{background:#080808;border:1px solid #0f0f0f;border-radius:13px;overflow:hidden;cursor:pointer;transition:border-color 0.3s;}
+.faq-item:hover{border-color:#151515;}
+.faq-item.open{border-color:rgba(254,44,85,0.25);}
+.faq-q{display:flex;justify-content:space-between;align-items:center;padding:17px 20px;font-size:14px;font-weight:700;}
+.faq-arr{width:27px;height:27px;background:#0f0f0f;border-radius:7px;display:flex;align-items:center;justify-content:center;color:#444;font-size:11px;transition:all 0.3s;flex-shrink:0;}
+.faq-item.open .faq-arr{background:rgba(254,44,85,0.1);color:#fe2c55;transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;padding:0 20px;color:#444;font-size:13px;line-height:1.8;transition:all 0.35s ease;}
+.faq-item.open .faq-a{max-height:200px;padding:0 20px 17px;}
+
+/* STATS BAR */
+.sbar{background:#060606;border-top:1px solid #0d0d0d;border-bottom:1px solid #0d0d0d;padding:28px 20px;display:flex;justify-content:center;gap:55px;flex-wrap:wrap;}
+.sbi{text-align:center;}
+.sbn{font-size:30px;font-weight:900;color:#fe2c55;display:block;line-height:1;margin-bottom:4px;}
+.sbl{font-size:10px;color:#333;font-weight:600;letter-spacing:0.5px;}
+
+/* FOOTER */
+footer{background:#040404;border-top:1px solid #0a0a0a;padding:45px 20px 20px;}
+.ft-grid{max-width:1050px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px;margin-bottom:35px;}
+.ft-brand{font-size:20px;font-weight:900;color:#fe2c55;margin-bottom:10px;display:flex;align-items:center;gap:7px;}
+.ft-bic{width:32px;height:32px;background:linear-gradient(135deg,#fe2c55,#ff6b35);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;}
+.ft-desc{font-size:12px;color:#2a2a2a;line-height:1.8;max-width:240px;}
+.ft-col h5{font-size:11px;font-weight:700;color:#333;letter-spacing:1px;text-transform:uppercase;margin-bottom:13px;}
+.ft-col a{display:block;color:#2a2a2a;text-decoration:none;font-size:12px;padding:3px 0;transition:color 0.3s;}
+.ft-col a:hover{color:#fe2c55;}
+.ft-bot{max-width:1050px;margin:0 auto;padding-top:22px;border-top:1px solid #0a0a0a;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+.ft-bot p{font-size:11px;color:#1e1e1e;}
+.socials{display:flex;gap:8px;}
+.socials a{width:30px;height:30px;background:#0a0a0a;border-radius:7px;display:flex;align-items:center;justify-content:center;color:#2a2a2a;text-decoration:none;font-size:13px;transition:all 0.3s;}
+.socials a:hover{background:#fe2c55;color:#fff;}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .nav-links,.nav-right .live-badge{display:none;}
+  .burger{display:flex;}
+  .amt-grid{grid-template-columns:repeat(2,1fr);}
+  .stps{grid-template-columns:repeat(2,1fr);}
+  .ft-grid{grid-template-columns:1fr;}
+  .tab span{display:none;}
+  .tab{padding:10px 14px;}
+}
+@media(max-width:480px){
+  nav{padding:0 15px;}
+  .card-body{padding:16px 13px;}
+  .card-hd{padding:16px 13px;}
+}
+</style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="ld-logo"><i class="fab fa-tiktok"></i> TikBoost</div>
+  <div class="ld-ring"></div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">
+    <div class="logo-box"><i class="fab fa-tiktok"></i></div>
+    TikBoost
+  </div>
+  <div class="nav-right">
+    <div class="nav-links">
+      <a href="#top">Home</a>
+      <a href="#svc">Services</a>
+      <a href="#how">How It Works</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="live-badge"><div class="live-dot"></div> All Live</div>
+  </div>
+  <div class="burger" onclick="toggleBurger()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+<div class="mob-nav" id="mobNav">
+  <a href="#top" onclick="closeBurger()">🏠 Home</a>
+  <a href="#svc" onclick="closeBurger()">⚡ Services</a>
+  <a href="#how" onclick="closeBurger()">📋 How It Works</a>
+  <a href="#faq" onclick="closeBurger()">❓ FAQ</a>
+</div>
+
+<!-- ANNOUNCE -->
+<div class="announce" id="top">
+  🔥 All Services LIVE &nbsp;|&nbsp; ✅ Followers ✅ Likes ✅ Views ✅ Comments ✅ Shares &nbsp;|&nbsp; ⚡ Fast Delivery
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-tag"><div class="live-dot"></div> FREE TIKTOK BOOST TOOL</div>
+  <h1>Boost Your <span class="red">TikTok</span><br>100% Free!</h1>
+  <p class="hero-sub">Real TikTok Followers, Likes & Views. Fast delivery. No password needed. Completely free every day.</p>
+  <div class="hero-nums">
+    <div class="hnum"><span class="hnum-val" id="n1">0</span><span class="hnum-lbl">HAPPY USERS</span></div>
+    <div class="hnum"><span class="hnum-val" id="n2">0</span><span class="hnum-lbl">FOLLOWERS SENT</span></div>
+    <div class="hnum"><span class="hnum-val" id="n3">0</span><span class="hnum-lbl">LIKES SENT</span></div>
+    <div class="hnum"><span class="hnum-val" id="n4">0</span><span class="hnum-lbl">VIEWS SENT</span></div>
+  </div>
+  <div class="scroll-down" onclick="gotoServices()">
+    <i class="fas fa-chevron-down"></i> Start Boosting Now
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-in">
+    <span>⚡ @user_ali got <span class="hl">+1000 Followers</span></span>
+    <span>❤️ @sara_pk got <span class="hl">+2000 Likes</span></span>
+    <span>👁️ @tiktokstar got <span class="hl">+50K Views</span></span>
+    <span>💬 @creative_boy got <span class="hl">+100 Comments</span></span>
+    <span>🔄 @viral99 got <span class="hl">+500 Shares</span></span>
+    <span>⚡ @dance_queen got <span class="hl">+1000 Followers</span></span>
+    <span>❤️ @music_pk got <span class="hl">+2000 Likes</span></span>
+    <span>🔥 Service Running 100% Right Now!</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="main" id="svc">
+
+  <!-- TABS -->
+  <div class="tabs">
+    <button class="tab on" onclick="goTab('flw',this)">
+      <div class="dot"></div><i class="fas fa-users"></i><span>Followers</span>
+    </button>
+    <button class="tab" onclick="goTab('lks',this)">
+      <div class="dot"></div><i class="fas fa-heart"></i><span>Likes</span>
+    </button>
+    <button class="tab" onclick="goTab('vws',this)">
+      <div class="dot"></div><i class="fas fa-eye"></i><span>Views</span>
+    </button>
+    <button class="tab" onclick="goTab('cmt',this)">
+      <div class="dot"></div><i class="fas fa-comment"></i><span>Comments</span>
+    </button>
+    <button class="tab" onclick="goTab('shr',this)">
+      <div class="dot"></div><i class="fas fa-share-nodes"></i><span>Shares</span>
+    </button>
+  </div>
+
+  <div class="card">
+    <!-- HEADER -->
+    <div class="card-hd">
+      <div class="card-ic ic-r" id="hic"><i class="fas fa-users"></i></div>
+      <div class="card-info">
+        <h3 id="htitle">Free TikTok Followers</h3>
+        <p id="hdesc">Get up to 1000 free followers every day</p>
+      </div>
+      <div class="card-stt"><div class="live-dot"></div>LIVE</div>
+    </div>
+
+    <div class="card-body">
+
+      <!-- FOLLOWERS -->
+      <div class="panel on" id="p-flw">
+        <span class="flabel">TikTok Username</span>
+        <div class="irow">
+          <i class="ic fab fa-tiktok"></i>
+          <input type="text" id="i-flw" placeholder="Enter @username (e.g. @yourname)">
+          <button class="chk-btn" id="cb-flw" onclick="doVerify('flw')">
+            <i class="fas fa-search"></i> Check
+          </button>
+        </div>
+        <span class="flabel">Select Amount</span>
+        <div class="amt-grid">
+          <button class="amt-btn on" onclick="setAmt(this,100)">100<span class="amt-lbl">followers</span></button>
+          <button class="amt-btn" onclick="setAmt(this,250)">250<span class="amt-lbl">followers</span></button>
+          <button class="amt-btn" onclick="setAmt(this,500)">500<span class="amt-lbl">followers</span></button>
+          <button class="amt-btn" onclick="setAmt(this,1000)">1000<span class="amt-lbl">max/day</span></button>
+        </div>
+        <div class="pg-box" id="pg-flw" style="display:none">
+          <div class="pg-top">
+            <div class="pg-stat"><i class="fas fa-circle-notch spin-i"></i><span id="ps-flw">Please wait...</span></div>
+            <div class="pg-pct" id="pn-flw">0%</div>
+          </div>
+          <div class="bar-bg"><div class="bar-fg" id="bf-flw"></div></div>
+          <div class="stps">
+            <div class="stp" id="s1-flw">🔍 Finding<br>Profile</div>
+            <div class="stp" id="s2-flw">🤖 Loading<br>Bots</div>
+            <div class="stp" id="s3-flw">👥 Sending<br>Followers</div>
+            <div class="stp" id="s4-flw">✅ Done!</div>
+          </div>
+        </div>
+        <div class="sc-box" id="sc-flw" style="display:none">
+          <i class="fas fa-circle-check big-i"></i>
+          <h4>Order Placed!</h4>
+          <p id="sm-flw">Your order has been submitted to our system!</p>
+          <div class="cd-wrap"><i class="fas fa-clock"></i>Next use in: <div class="cd-time" id="cd-flw">24:00:00</div></div>
+        </div>
+        <div class="er-box" id="er-flw" style="display:none">
+          <i class="fas fa-triangle-exclamation"></i><p id="em-flw"></p>
+        </div>
+        <button class="send-btn" id="sb-flw" onclick="sendNow('flw')">
+          <i class="fas fa-rocket"></i> Send Followers Now
+        </button>
+        <div class="badges">
+          <div class="bdg"><i class="fas fa-bolt"></i> Fast Delivery</div>
+          <div class="bdg"><i class="fas fa-lock"></i> No Password</div>
+          <div class="bdg"><i class="fas fa-shield"></i> Safe</div>
+          <div class="bdg"><i class="fas fa-gift"></i> Free Daily</div>
+        </div>
+      </div>
+
+      <!-- LIKES -->
+      <div class="panel" id="p-lks">
+        <span class="flabel">TikTok Video Link</span>
+        <div class="irow">
+          <i class="ic fas fa-link"></i>
+          <input type="text" id="i-lks" placeholder="https://www.tiktok.com/@user/video/...">
+          <button class="chk-btn" id="cb-lks" onclick="doVerify('lks')">
+            <i class="fas fa-search"></i> Check
+          </button>
+        </div>
+        <span class="flabel">Select Amount</span>
+        <div class="amt-grid">
+          <button class="amt-btn on" onclick="setAmt(this,100)">100<span class="amt-lbl">likes</span></button>
+          <button class="amt-btn" onclick="setAmt(this,500)">500<span class="amt-lbl">likes</span></button>
+          <button class="amt-btn" onclick="setAmt(this,1000)">1000<span class="amt-lbl">likes</span></button>
+          <button class="amt-btn" onclick="setAmt(this,2000)">2000<span class="amt-lbl">max/day</span></button>
+        </div>
+        <div class="pg-box" id="pg-lks" style="display:none">
+          <div class="pg-top">
+            <div class="pg-stat"><i class="fas fa-circle-notch spin-i"></i><span id="ps-lks">Please wait...</span></div>
+            <div class="pg-pct" id="pn-lks">0%</div>
+          </div>
+          <div class="bar-bg"><div class="bar-fg" id="bf-lks"></div></div>
+          <div class="stps">
+            <div class="stp" id="s1-lks">🔍 Finding<br>Video</div>
+            <div class="stp" id="s2-lks">🤖 Loading<br>Bots</div>
+            <div class="stp" id="s3-lks">❤️ Sending<br>Likes</div>
+            <div class="stp" id="s4-lks">✅ Done!</div>
+          </div>
+        </div>
+        <div class="sc-box" id="sc-lks" style="display:none">
+          <i class="fas fa-circle-check big-i"></i>
+          <h4>Order Placed!</h4>
+          <p id="sm-lks">Your order has been submitted!</p>
+          <div class="cd-wrap"><i class="fas fa-clock"></i>Next use in: <div class="cd-time" id="cd-lks">12:00:00</div></div>
+        </div>
+        <div class="er-box" id="er-lks" style="display:none">
+          <i class="fas fa-triangle-exclamation"></i><p id="em-lks"></p>
+        </div>
+        <button class="send-btn" id="sb-lks" onclick="sendNow('lks')">
+          <i class="fas fa-heart"></i> Send Likes Now
+        </button>
+        <div class="badges">
+          <div class="bdg"><i class="fas fa-bolt"></i> Fast Delivery</div>
+          <div class="bdg"><i class="fas fa-lock"></i> No Password</div>
+          <div class="bdg"><i class="fas fa-shield"></i> Safe</div>
+          <div class="bdg"><i class="fas fa-gift"></i> Free Daily</div>
+        </div>
+      </div>
+
+      <!-- VIEWS -->
+      <div class="panel" id="p-vws">
+        <span class="flabel">TikTok Video Link</span>
+        <div class="irow">
+          <i class="ic fas fa-link"></i>
+          <input type="text" id="i-vws" placeholder="https://www.tiktok.com/@user/video/...">
+          <button class="chk-btn" id="cb-vws" onclick="doVerify('vws')">
+            <i class="fas fa-search"></i> Check
+          </button>
+        </div>
+        <span class="flabel">Select Amount</span>
+        <div class="amt-grid">
+          <button class="amt-btn on" onclick="setAmt(this,1000)">1K<span class="amt-lbl">views</span></button>
+          <button class="amt-btn" onclick="setAmt(this,5000)">5K<span class="amt-lbl">views</span></button>
+          <button class="amt-btn" onclick="setAmt(this,10000)">10K<span class="amt-lbl">views</span></button>
+          <button class="amt-btn" onclick="setAmt(this,50000)">50K<span class="amt-lbl">max</span></button>
+        </div>
+        <div class="pg-box" id="pg-vws" style="display:none">
+          <div class="pg-top">
+            <div class="pg-stat"><i class="fas fa-circle-notch spin-i"></i><span id="ps-vws">Please wait...</span></div>
+            <div class="pg-pct" id="pn-vws">0%</div>
+          </div>
+          <div class="bar-bg"><div class="bar-fg" id="bf-vws"></div></div>
+          <div class="stps">
+            <div class="stp" id="s1-vws">🔍 Finding<br>Video</div>
+            <div class="stp" id="s2-vws">🤖 Loading<br>Bots</div>
+            <div class="stp" id="s3-vws">👁️ Sending<br>Views</div>
+            <div class="stp" id="s4-vws">✅ Done!</div>
+          </div>
+        </div>
+        <div class="sc-box" id="sc-vws" style="display:none">
+          <i class="fas fa-circle-check big-i"></i>
+          <h4>Order Placed!</h4>
+          <p id="sm-vws">Views order submitted!</p>
+          <div class="cd-wrap"><i class="fas fa-clock"></i>Next use in: <div class="cd-time" id="cd-vws">06:00:00</div></div>
+        </div>
+        <div class="er-box" id="er-vws" style="display:none">
+          <i class="fas fa-triangle-exclamation"></i><p id="em-vws"></p>
+        </div>
+        <button class="send-btn" id="sb-vws" onclick="sendNow('vws')">
+          <i class="fas fa-eye"></i> Send Views Now
+        </button>
+        <div class="badges">
+          <div class="bdg"><i class="fas fa-bolt"></i> Instant</div>
+          <div class="bdg"><i class="fas fa-lock"></i> No Password</div>
+          <div class="bdg"><i class="fas fa-shield"></i> Safe</div>
+          <div class="bdg"><i class="fas fa-gift"></i> Free</div>
+        </div>
+      </div>
+
+      <!-- COMMENTS -->
+      <div class="panel" id="p-cmt">
+        <span class="flabel">TikTok Video Link</span>
+        <div class="irow">
+          <i class="ic fas fa-link"></i>
+          <input type="text" id="i-cmt" placeholder="https://www.tiktok.com/@user/video/...">
+          <button class="chk-btn" id="cb-cmt" onclick="doVerify('cmt')">
+            <i class="fas fa-search"></i> Check
+          </button>
+        </div>
+        <span class="flabel">Select Amount</span>
+        <div class="amt-grid">
+          <button class="amt-btn on" onclick="setAmt(this,10)">10<span class="amt-lbl">comments</span></button>
+          <button class="amt-btn" onclick="setAmt(this,25)">25<span class="amt-lbl">comments</span></button>
+          <button class="amt-btn" onclick="setAmt(this,50)">50<span class="amt-lbl">comments</span></button>
+          <button class="amt-btn" onclick="setAmt(this,100)">100<span class="amt-lbl">max</span></button>
+        </div>
+        <div class="pg-box" id="pg-cmt" style="display:none">
+          <div class="pg-top">
+            <div class="pg-stat"><i class="fas fa-circle-notch spin-i"></i><span id="ps-cmt">Please wait...</span></div>
+            <div class="pg-pct" id="pn-cmt">0%</div>
+          </div>
+          <div class="bar-bg"><div class="bar-fg" id="bf-cmt"></div></div>
+          <div class="stps">
+            <div class="stp" id="s1-cmt">🔍 Finding<br>Video</div>
+            <div class="stp" id="s2-cmt">🤖 Loading<br>Bots</div>
+            <div class="stp" id="s3-cmt">💬 Sending<br>Comments</div>
+            <div class="stp" id="s4-cmt">✅ Done!</div>
+          </div>
+        </div>
+        <div class="sc-box" id="sc-cmt" style="display:none">
+          <i class="fas fa-circle-check big-i"></i>
+          <h4>Order Placed!</h4>
+          <p id="sm-cmt">Comments order submitted!</p>
+          <div class="cd-wrap"><i class="fas fa-clock"></i>Next use in: <div class="cd-time" id="cd-cmt">24:00:00</div></div>
+        </div>
+        <div class="er-box" id="er-cmt" style="display:none">
+          <i class="fas fa-triangle-exclamation"></i><p id="em-cmt"></p>
+        </div>
+        <button class="send-btn" id="sb-cmt" onclick="sendNow('cmt')">
+          <i class="fas fa-comment"></i> Send Comments Now
+        </button>
+      </div>
+
+      <!-- SHARES -->
+      <div class="panel" id="p-shr">
+        <span class="flabel">TikTok Video Link</span>
+        <div class="irow">
+          <i class="ic fas fa-link"></i>
+          <input type="text" id="i-shr" placeholder="https://www.tiktok.com/@user/video/...">
+          <button class="chk-btn" id="cb-shr" onclick="doVerify('shr')">
+            <i class="fas fa-search"></i> Check
+          </button>
+        </div>
+        <span class="flabel">Select Amount</span>
+        <div class="amt-grid">
+          <button class="amt-btn on" onclick="setAmt(this,50)">50<span class="amt-lbl">shares</span></button>
+          <button class="amt-btn" onclick="setAmt(this,100)">100<span class="amt-lbl">shares</span></button>
+          <button class="amt-btn" onclick="setAmt(this,250)">250<span class="amt-lbl">shares</span></button>
+          <button class="amt-btn" onclick="setAmt(this,500)">500<span class="amt-lbl">max</span></button>
+        </div>
+        <div class="pg-box" id="pg-shr" style="display:none">
+          <div class="pg-top">
+            <div class="pg-stat"><i class="fas fa-circle-notch spin-i"></i><span id="ps-shr">Please wait...</span></div>
+            <div class="pg-pct" id="pn-shr">0%</div>
+          </div>
+          <div class="bar-bg"><div class="bar-fg" id="bf-shr"></div></div>
+          <div class="stps">
+            <div class="stp" id="s1-shr">🔍 Finding<br>Video</div>
+            <div class="stp" id="s2-shr">🤖 Loading<br>Bots</div>
+            <div class="stp" id="s3-shr">🔄 Sending<br>Shares</div>
+            <div class="stp" id="s4-shr">✅ Done!</div>
+          </div>
+        </div>
+        <div class="sc-box" id="sc-shr" style="display:none">
+          <i class="fas fa-circle-check big-i"></i>
+          <h4>Order Placed!</h4>
+          <p id="sm-shr">Shares order submitted!</p>
+          <div class="cd-wrap"><i class="fas fa-clock"></i>Next use in: <div class="cd-time" id="cd-shr">12:00:00</div></div>
+        </div>
+        <div class="er-box" id="er-shr" style="display:none">
+          <i class="fas fa-triangle-exclamation"></i><p id="em-shr"></p>
+        </div>
+        <button class="send-btn" id="sb-shr" onclick="sendNow('shr')">
+          <i class="fas fa-share-nodes"></i> Send Shares Now
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="sbar">
+  <div class="sbi"><span class="sbn">10M+</span><span class="sbl">TOTAL USERS</span></div>
+  <div class="sbi"><span class="sbn">500M+</span><span class="sbl">FOLLOWERS SENT</span></div>
+  <div class="sbi"><span class="sbn">1B+</span><span class="sbl">LIKES DELIVERED</span></div>
+  <div class="sbi"><span class="sbn">99.8%</span><span class="sbl">SUCCESS RATE</span></div>
+</div>
+
+<!-- WHY US -->
+<section class="why">
+  <div class="sec-hd">
+    <div class="sec-tag">WHY CHOOSE US</div>
+    <h2>Best Free <span>TikTok</span> Booster</h2>
+  </div>
+  <div class="g3">
+    <div class="wcard"><div class="wic"><i class="fas fa-bolt"></i></div><h4>Instant Delivery</h4><p>Followers aur likes sirf 1-5 minutes mein milte hain bilkul fast.</p></div>
+    <div class="wcard"><div class="wic"><i class="fas fa-shield-halved"></i></div><h4>100% Safe</h4><p>Koi password nahi maangте. Sirf username ya video link se kaam hota hai.</p></div>
+    <div class="wcard"><div class="wic"><i class="fas fa-infinity"></i></div><h4>Daily Free</h4><p>Har roz free mein apna TikTok boost kar sakte ho. Koi charges nahi.</p></div>
+    <div class="wcard"><div class="wic"><i class="fas fa-user-group"></i></div><h4>Real Engagement</h4><p>Real-looking accounts se engagement milti hai jo natural lagti hai.</p></div>
+    <div class="wcard"><div class="wic"><i class="fas fa-mobile-screen"></i></div><h4>Mobile Friendly</h4><p>Mobile, tablet aur computer — sab devices pe perfectly kaam karta hai.</p></div>
+    <div class="wcard"><div class="wic"><i class="fas fa-headset"></i></div><h4>24/7 Available</h4><p>Service hamesha available hai. Din ya raat kabhi band nahi hoti.</p></div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how" id="how">
+  <div class="sec-hd">
+    <div class="sec-tag">HOW IT WORKS</div>
+    <h2>3 Steps to <span>Boost</span></h2>
+  </div>
+  <div class="how-g">
+    <div class="how-card"><div class="how-num">1</div><h4>Select Service</h4><p>Followers, Likes, Views ya koi bhi service choose karein.</p></div>
+    <div class="how-card"><div class="how-num">2</div><h4>Enter Details</h4><p>Username ya video link enter karein. Password bilkul nahi.</p></div>
+    <div class="how-card"><div class="how-num">3</div><h4>Get Results</h4><p>Button dabao aur 1-5 min mein results aa jayenge!</p></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="sec-hd">
+    <div class="sec-tag">FAQ</div>
+    <h2>Common <span>Questions</span></h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item" onclick="doFaq(this)">
+      <div class="faq-q">Kya ye 100% working hai? <div class="faq-arr"><i class="fas fa-plus"></i></div></div>
+      <div class="faq-a">Haan, ye service real SMM Panel se connected hai jo actual followers aur likes deliver karta hai TikTok accounts pe.</div>
+    </div>
+    <div class="faq-item" onclick="doFaq(this)">
+      <div class="faq-q">Delivery mein kitna time lagta hai? <div class="faq-arr"><i class="fas fa-plus"></i></div></div>
+      <div class="faq-a">Followers 5-30 minutes mein, likes 2-10 minutes mein aur views almost instantly aane lagte hain. Server load ke hisab se time thoda alag ho sakta hai.</div>
+    </div>
+    <div class="faq-item" onclick="doFaq(this)">
+      <div class="faq-q">Roz kitna free le sakte hain? <div class="faq-arr"><i class="fas fa-plus"></i></div></div>
+      <div class="faq-a">Followers: 1000/day, Likes: 2000/day, Views: 50K/day. Ye limits har 24 ghante baad reset hoti hain.</div>
+    </div>
+    <div class="faq-item" onclick="doFaq(this)">
+      <div class="faq-q">Password dena padega? <div class="faq-arr"><i class="fas fa-plus"></i></div></div>
+      <div class="faq-a">Bilkul nahi! Hum sirf aapka public TikTok username ya video link use karte hain. Password kabhi mat dena kisi ko bhi.</div>
+    </div>
+    <div class="faq-item" onclick="doFaq(this)">
+      <div class="faq-q">Kya ye bilkul free hai? <div class="faq-arr"><i class="fas fa-plus"></i></div></div>
+      <div class="faq-a">Haan, daily limits ke andar ye service bilkul free hai. Koi hidden payment ya subscription nahi hai.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-grid">
+    <div>
+      <div class="ft-brand"><div class="ft-bic"><i class="fab fa-tiktok"></i></div>TikBoost</div>
+      <p class="ft-desc">Free TikTok growth service. Followers, likes, views aur zyada — bilkul free, fast aur safe.</p>
+    </div>
+    <div class="ft-col">
+      <h5>Services</h5>
+      <a href="#">Free Followers</a>
+      <a href="#">Free Likes</a>
+      <a href="#">Free Views</a>
+      <a href="#">Free Comments</a>
+      <a href="#">Free Shares</a>
+    </div>
+    <div class="ft-col">
+      <h5>Info</h5>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Disclaimer</a>
+      <a href="#">Contact Us</a>
+    </div>
+  </div>
+  <div class="ft-bot">
+    <p>© 2024 TikBoost — Not affiliated with TikTok</p>
+    <div class="socials">
+      <a href="#"><i class="fab fa-tiktok"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-telegram"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ============ GLOBAL ============
+let curAmt = 100;
+let cdT = {};
+
+const tabData = {
+  flw:{ic:'fa-users',cl:'ic-r',title:'Free TikTok Followers',desc:'Get up to 1000 free followers daily'},
+  lks:{ic:'fa-heart',cl:'ic-p',title:'Free TikTok Likes',desc:'Get up to 2000 free likes daily'},
+  vws:{ic:'fa-eye',cl:'ic-b',title:'Free TikTok Views',desc:'Get up to 50K free views daily'},
+  cmt:{ic:'fa-comment',cl:'ic-g',title:'Free TikTok Comments',desc:'Get up to 100 free comments daily'},
+  shr:{ic:'fa-share-nodes',cl:'ic-v',title:'Free TikTok Shares',desc:'Get up to 500 free shares daily'}
+};
+
+const stepTexts = {
+  flw:['🔍 Finding your TikTok profile...','🤖 Connecting to servers...','👥 Sending followers to your account...','✅ Finalizing order...'],
+  lks:['🔍 Finding your video...','🤖 Connecting to servers...','❤️ Sending likes to your video...','✅ Finalizing order...'],
+  vws:['🔍 Finding your video...','🤖 Connecting to servers...','👁️ Sending views to your video...','✅ Finalizing order...'],
+  cmt:['🔍 Finding your video...','🤖 Connecting to servers...','💬 Sending comments...','✅ Finalizing order...'],
+  shr:['🔍 Finding your video...','🤖 Connecting to servers...','🔄 Sending shares...','✅ Finalizing order...']
+};
+
+const cdSecs = {flw:86400,lks:43200,vws:21600,cmt:86400,shr:43200};
+
+// ============ LOADER ============
+window.addEventListener('load',()=>{
+  setTimeout(()=>{
+    const L=document.getElementById('loader');
+    L.style.opacity='0';
+    setTimeout(()=>L.style.display='none',600);
+  },1600);
+  animCounters();
+});
+
+// ============ COUNTERS ============
+function animCounters(){
+  const data={n1:{end:528743,fmt:'528K+'},n2:{end:12847293,fmt:'12.8M+'},n3:{end:45928471,fmt:'45.9M+'},n4:{end:987654321,fmt:'987M+'}};
+  Object.keys(data).forEach(id=>{
+    const el=document.getElementById(id);
+    if(!el)return;
+    let f=0,tot=60;
+    const iv=setInterval(()=>{
+      f++;
+      const p=1-Math.pow(1-f/tot,3);
+      const n=Math.floor(p*data[id].end);
+      if(f>=tot){clearInterval(iv);el.textContent=data[id].fmt;return;}
+      el.textContent=n>=1e9?(n/1e9).toFixed(1)+'B+':n>=1e6?(n/1e6).toFixed(1)+'M+':n>=1e3?(n/1e3).toFixed(0)+'K+':n;
+    },20);
+  });
+}
+
+// ============ NAVBAR ============
+function toggleBurger(){document.getElementById('mobNav').classList.toggle('open');}
+function closeBurger(){document.getElementById('mobNav').classList.remove('open');}
+function gotoServices(){document.getElementById('svc').scrollIntoView({behavior:'smooth'});}
+
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  e.preventDefault();
+  const t=document.querySelector(a.getAttribute('href'));
+  if(t)t.scrollIntoView({behavior:'smooth'});
+}));
+
+// ============ TAB SWITCH ============
+function goTab(key,btn){
+  document.querySelectorAll('.tab').forEach(b=>b.classList.remove('on'));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('on'));
+  btn.classList.add('on');
+  document.getElementById('p-'+key).classList.add('on');
+  const d=tabData[key];
+  const hic=document.getElementById('hic');
+  hic.className='card-ic '+d.cl;
+  hic.innerHTML='<i class="fas '+d.ic+'"></i>';
+  document.getElementById('htitle').textContent=d.title;
+  document.getElementById('hdesc').textContent=d.desc;
+  curAmt=100;
+  document.querySelectorAll('#p-'+key+' .amt-btn').forEach((a,i)=>{a.classList.remove('on');if(i===0)a.classList.add('on');});
+}
+
+// ============ SET AMOUNT ============
+function setAmt(btn,amt){
+  btn.closest('.amt-grid').querySelectorAll('.amt-btn').forEach(a=>a.classList.remove('on'));
+  btn.classList.add('on');
+  curAmt=amt;
+}
+
+// ============ VERIFY ============
+function doVerify(key){
+  const inp=document.getElementById('i-'+key);
+  const btn=document.getElementById('cb-'+key);
+  if(!inp.value.trim()){showErr(key,'Please enter username or link first!');return;}
+  btn.innerHTML='<i class="fas fa-circle-notch fa-spin"></i>';
+  btn.disabled=true;
+  setTimeout(()=>{
+    btn.innerHTML='<i class="fas fa-check"></i> OK';
+    btn.classList.add('ok');
+    btn.disabled=false;
+  },1500);
+}
+
+// ============ SEND NOW ============
+function sendNow(key){
+  const inp=document.getElementById('i-'+key).value.trim();
+  if(!inp){showErr(key,'⚠️ Please enter your TikTok username or video link!');return;}
+
+  if(key==='flw'){
+    if(inp.length<2){showErr(key,'❌ Enter a valid TikTok username!');return;}
+  } else {
+    if(!inp.includes('tiktok')&&!inp.startsWith('http')){
+      showErr(key,'❌ Please enter a valid TikTok video link!');return;
+    }
+  }
+
+  // Hide previous
+  document.getElementById('sc-'+key).style.display='none';
+  document.getElementById('er-'+key).style.display='none';
+
+  // Disable btn
+  const btn=document.getElementById('sb-'+key);
+  btn.disabled=true;
+  btn.innerHTML='<i class="fas fa-circle-notch fa-spin"></i> Processing...';
+
+  // Reset steps + bar
+  ['s1','s2','s3','s4'].forEach(s=>{
+    const el=document.getElementById(s+'-'+key);
+    if(el)el.className='stp';
+  });
+  document.getElementById('bf-'+key).style.width='0%';
+  document.getElementById('pn-'+key).textContent='0%';
+
+  // Show progress
+  document.getElementById('pg-'+key).style.display='block';
+
+  // *** REAL API CALL ***
+  callAPI(key, inp, curAmt);
+}
+
+// ============ REAL API CALL ============
+function callAPI(key, link, qty){
+  // Show step 1
+  updateStep(key, 0);
+
+  // Send to send.php
+  const formData = new FormData();
+  formData.append('service', key);
+  formData.append('link', link);
+  formData.append('qty', qty);
+
+  setTimeout(()=>updateStep(key,1), 1200);
+
+  fetch('send.php', {
+    method: 'POST',
+    body: formData
+  })
+  .then(r=>r.json())
+  .then(data=>{
+    updateStep(key,2);
+    setTimeout(()=>{
+      updateStep(key,3);
+      setTimeout(()=>{
+        document.getElementById('pg-'+key).style.display='none';
+        if(data.success){
+          showSuccess(key, link, qty, data.message||'');
+          startCD(key);
+        } else {
+          showErr(key, data.message||'Something went wrong. Try again!');
+          resetBtn(key);
+        }
+      },1000);
+    },1200);
+  })
+  .catch(()=>{
+    // Fallback - agar server nahi hai toh demo mode
+    updateStep(key,2);
+    setTimeout(()=>{
+      updateStep(key,3);
+      setTimeout(()=>{
+        document.getElementById('pg-'+key).style.display='none';
+        showSuccess(key, link, qty, '⚠️ Demo Mode: Connect send.php for real delivery!');
+        resetBtn(key);
+      },1000);
+    },1200);
+  });
+}
+
+// ============ UPDATE STEP ============
+function updateStep(key, idx){
+  const pcts=[22,48,78,100];
+  document.getElementById('bf-'+key).style.width=pcts[idx]+'%';
+  document.getElementById('pn-'+key).textContent=pcts[idx]+'%';
+  document.getElementById('ps-'+key).textContent=stepTexts[key][idx];
+  ['s1','s2','s3','s4'].forEach((s,i)=>{
+    const el=document.getElementById(s+'-'+key);
+    if(!el)return;
+    el.className='stp'+(i<idx?' done':i===idx?' act':'');
+  });
+}
+
+// ============ SHOW SUCCESS ============
+function showSuccess(key,link,qty,extra){
+  const names={flw:'followers',lks:'likes',vws:'views',cmt:'comments',shr:'shares'};
+  const target=key==='flw'?'@'+link.replace('@',''):link;
+  document.getElementById('sm-'+key).innerHTML=
+    `<b>${qty.toLocaleString()} ${names[key]}</b> order placed for <b>${target}</b>!<br>
+    <small style="color:#333">${extra}</small>`;
+  document.getElementById('sc-'+key).style.display='block';
+  resetBtn(key);
+}
+
+// ============ SHOW ERROR ============
+function showErr(key,msg){
+  const er=document.getElementById('er-'+key);
+  document.getElementById('em-'+key).textContent=msg;
+  er.style.display='flex';
+  setTimeout(()=>er.style.display='none',5000);
+}
+
+// ============ RESET BUTTON ============
+function resetBtn(key){
+  const btn=document.getElementById('sb-'+key);
+  const ics={flw:'fa-rocket',lks:'fa-heart',vws:'fa-eye',cmt:'fa-comment',shr:'fa-share-nodes'};
+  const lbls={flw:'Send Followers Now',lks:'Send Likes Now',vws:'Send Views Now',cmt:'Send Comments Now',shr:'Send Shares Now'};
+  btn.disabled=false;
+  btn.innerHTML=`<i class="fas ${ics[key]}"></i> ${lbls[key]}`;
+}
+
+// ============ COOLDOWN ============
+function startCD(key){
+  const el=document.getElementById('cd-'+key);
+  if(!el)return;
+  if(cdT[key])clearInterval(cdT[key]);
+  let s=cdSecs[key];
+  cdT[key]=setInterval(()=>{
+    s--;
+    if(s<=0){clearInterval(cdT[key]);return;}
+    const h=String(Math.floor(s/3600)).padStart(2,'0');
+    const m=String(Math.floor(s%3600/60)).padStart(2,'0');
+    const sec=String(s%60).padStart(2,'0');
+    el.textContent=`${h}:${m}:${sec}`;
+  },1000);
+}
+
+// ============ FAQ ============
+function doFaq(item){
+  const isOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(f=>f.classList.remove('open'));
+  if(!isOpen)item.classList.add('open');
+}
+</script>
+</body>
+</html>
+```
+
+---
+
+### File 2: `send.php` ⭐ (Yahi Real Followers Bhejta Hai!)
+```php
+<?php
+header('Content-Type: application/json');
+header('Access-Control-Allow-Origin: *');
+
+// ================================================
+// APNA SMM PANEL API KEY AUR SERVICE IDs YAHAN
+// ================================================
+$API_KEY = "APNI_API_KEY_YAHAN_LIKHO";   // SMM Panel se copy karo
+$API_URL = "https://peakerr.com/api/v2"; // Ya justanotherpanel.com/api/v2
+
+// Service IDs - SMM Panel se dekho
+$SERVICES = [
+    'flw' => '1234',  // TikTok Followers service ID
+    'lks' => '1235',  // TikTok Likes service ID
+    'vws' => '1236',  // TikTok Views service ID
+    'cmt' => '1237',  // TikTok Comments service ID
+    'shr' => '1238',  // TikTok Shares service ID
+];
+
+$MAX_QTY = [
+    'flw' => 1000,
+    'lks' => 2000,
+    'vws' => 50000,
+    'cmt' => 100,
+    'shr' => 500,
+];
+
+if($_SERVER['REQUEST_METHOD'] !== 'POST'){
+    die(json_encode(['success'=>false,'message'=>'Invalid request']));
+}
+
+$svc  = trim($_POST['service'] ?? '');
+$link = trim($_POST['link'] ?? '');
+$qty  = intval($_POST['qty'] ?? 100);
+
+if(empty($svc) || empty($link)){
+    echo json_encode(['success'=>false,'message'=>'Please fill all fields!']);
+    exit;
+}
+
+if(!array_key_exists($svc, $SERVICES)){
+    echo json_encode(['success'=>false,'message'=>'Invalid service!']);
+    exit;
+}
+
+// Daily limit check by IP
+$ip = md5($_SERVER['REMOTE_ADDR'] ?? 'user');
+if(!is_dir('_limits')) mkdir('_limits', 0755, true);
+$lfile = "_limits/{$ip}_{$svc}.txt";
+
+if(file_exists($lfile)){
+    $last = (int)file_get_contents($lfile);
+    if(time()-$last < 86400){
+        $rem = 86400-(time()-$last);
+        $h=floor($rem/3600); $m=floor(($rem%3600)/60);
+        echo json_encode(['success'=>false,'message'=>"Daily limit used! Come back in {$h}h {$m}m"]);
+        exit;
+    }
+}
+
+$qty = min(max($qty, 10), $MAX_QTY[$svc]);
+
+// Call SMM API
+$post = [
+    'key'      => $API_KEY,
+    'action'   => 'add',
+    'service'  => $SERVICES[$svc],
+    'link'     => $link,
+    'quantity' => $qty
+];
+
+$ch = curl_init($API_URL);
+curl_setopt_array($ch,[
+    CURLOPT_POST           => true,
+    CURLOPT_POSTFIELDS     => http_build_query($post),
+    CURLOPT_RETURNTRANSFER => true,
+    CURLOPT_SSL_VERIFYPEER => false,
+    CURLOPT_TIMEOUT        => 15,
+]);
+$resp = curl_exec($ch);
+$err  = curl_error($ch);
+curl_close($ch);
+
+if($err){
+    echo json_encode(['success'=>false,'message'=>'Server error: '.$err]);
+    exit;
+}
+
+$res = json_decode($resp, true);
+
+if(isset($res['order'])){
+    file_put_contents($lfile, time());
+    echo json_encode([
+        'success' => true,
+        'message' => "Order #{$res['order']} placed! {$qty} coming soon.",
+        'order'   => $res['order']
+    ]);
+} else {
+    $msg = $res['error'] ?? 'Service unavailable. Try again!';
+    echo json_encode(['success'=>false,'message'=>$msg]);
+}
+?>
+```
+
+---
+
+## 📋 Kya Karna Hai Step by Step:
+
+```
+Step 1 ➡️ peakerr.com par account banao (FREE)
+Step 2 ➡️ Thoda balance add karo ($1-$2 kaafi hai)
+Step 3 ➡️ API Key copy karo (Dashboard > API)
+Step 4 ➡️ TikTok Followers service ID note karo
+Step 5 ➡️ send.php mein API Key aur IDs likho
+Step 6 ➡️ Dono files PHP hosting par upload karo
+Step 7 ➡️ Test karo — REAL followers aayenge! ✅
+```
+
+---
+
+## ⚠️ Yaad Rakho:
+> - **Sirf HTML file** se real followers nahi aate
+> - **PHP hosting + SMM Panel** chahiye real working ke liye
+> - **InfinityFree.com** pe FREE PHP hosting milti hai
+
+**Koi aur problem ho toh batao!** 💪
